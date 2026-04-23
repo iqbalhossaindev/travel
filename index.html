@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Slider Recreated</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-section">
+        <div class="hex-layer" aria-hidden="true"></div>
+
+        <div class="page-wrap">
+          <header class="title-banner">
+            <h1>Comment code</h1>
+          </header>
+
+          <section class="hero-slider" id="heroSlider">
+            <div class="hero-background" id="heroBackground"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+              <div class="topbar">
+                <div class="brand">
+                  <span class="brand-dot"></span>
+                  <span>Globe Express</span>
+                </div>
+
+                <nav class="main-nav">
+                  <a href="#">Home</a>
+                  <a href="#">Holidays</a>
+                  <a href="#">Destinations</a>
+                  <a href="#">Flights</a>
+                  <a href="#">Offers</a>
+                  <a href="#">Contact</a>
+                  <span class="nav-icon">⌕</span>
+                  <span class="nav-icon">◔</span>
+                </nav>
+              </div>
+
+              <div class="hero-grid">
+                <div class="hero-copy copy-animate" id="heroCopy">
+                  <div class="eyebrow" id="heroRegion"></div>
+                  <h2 id="heroTitle"></h2>
+                  <p id="heroDescription"></p>
+                  <button class="cta-button" type="button">
+                    <span class="cta-dot"></span>
+                    <span>Discover location</span>
+                  </button>
+                </div>
+
+                <div class="hero-side">
+                  <div class="preview-row" id="previewRow"></div>
+
+                  <div class="controls-row">
+                    <div class="arrow-group">
+                      <button class="circle-button" id="prevBtn" type="button" aria-label="Previous slide">❮</button>
+                      <button class="circle-button" id="nextBtn" type="button" aria-label="Next slide">❯</button>
+                    </div>
+
+                    <div class="progress-track">
+                      <div class="progress-bar" id="progressBar"></div>
+                    </div>
+
+                    <div class="slide-number" id="slideNumber">1</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="code-stack">
+            <div class="floating-symbol floating-left">○</div>
+            <div class="floating-symbol floating-right">×</div>
+
+            <article class="code-window code-window-small reveal">
+              <div class="code-header">
+                <div class="window-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="code-title">HTML</div>
+                <div class="code-spacer"></div>
+              </div>
+              <pre><code>&lt;div class="div"&gt;&lt;/div&gt;</code></pre>
+            </article>
+
+            <article class="code-window reveal">
+              <div class="code-header">
+                <div class="window-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="code-title">CSS</div>
+                <div class="code-spacer"></div>
+              </div>
+<pre><code>.div {
+  margin: 6rem 12rem;
+  height: 20rem;
+  width: 36rem;
+  background-size: 100% 100%;
+  box-shadow: 20px 20px 10px gray;
+  animation: slider 10s linear infinite;
+}
+
+@keyframes slider {
+  0%   { background-image: url(1.jpg); }
+  25%  { background-image: url(2.jpg); }
+  50%  { background-image: url(3.jpg); }
+  75%  { background-image: url(4.jpg); }
+  100% { background-image: url(5.jpg); }
+}</code></pre>
+            </article>
+          </section>
+
+          <p class="footer-note">Check description for source code!</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
